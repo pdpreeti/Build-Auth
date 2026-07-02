@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "usr_d7e5d752-8cde-4d28-a9ca-fe753cea43d2",
+      "name": "Arnav",
+      "email": "admin@example.com",
+      "role": "admin",
+      "passwordHash": "ba2ae76c7a303d71093f37c0f192b879:51e77ccb740c516334f533be27a1b8e5f5efd2b31d1bac1ff4cb0e47c036f0da0ec4af6d5f871ba8651c60082d5ab4f3ff1aa431d6f493bf73bc62e0730c5c1e",
+      "createdAt": "2026-07-02T10:31:23.348Z"
+    }
+  ],
+  "tasks": []
+}
